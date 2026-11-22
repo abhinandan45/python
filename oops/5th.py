@@ -20,4 +20,5 @@ class BankAccount:
 acc = BankAccount("Abhi", 1000)
 acc.deposit(500)
 acc.withdraw(200)
+acc.withdraw(100)
 print("Balance:", acc.get_balance())
