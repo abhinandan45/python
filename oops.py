@@ -28,7 +28,6 @@
 # print(s2.name,s2.marks)
 
 
-
 # class coaching():
 #     coaching_name = "placement adda"
 #     def __init__(self,name,cource):
