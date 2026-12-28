@@ -201,6 +201,7 @@
 
 # num =  (input("enter a number : "))
 
+
 # if len(num) < 6:
 #     print("weak password")
 
