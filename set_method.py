@@ -1,4 +1,4 @@
-'''add'''  #clear, pop, remove 
+'''add'''  #clear, pop, remove  
 
 # thisset = {"appple","mango","banana","cherry","orange"}
 # thisset.add("grapes")
