@@ -477,7 +477,6 @@
 
 
 
-
 # num = input("Enter number: ")
 # power = len(num)  
 
